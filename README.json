@@ -708,7 +708,7 @@
             "open_issues": 5,
             "owner": "jie666-6",
             "repo": "UrbanSARFloods",
-            "stars": 45,
+            "stars": 46,
             "topics": [
               "benchmark",
               "coherence",
@@ -3641,7 +3641,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:32:30.254Z",
+    "last_updated": "2026-11-28T22:48:33.979Z",
     "original_repository_info": {
       "archived": false,
       "description": "A comprehensive and up-to-date compilation of datasets, tools, methods, review papers, and competitions for remote sensing change detection.",
@@ -3650,7 +3650,7 @@
       "language": null,
       "license": null,
       "last_commit": "2026-09-09T08:17:49Z",
-      "open_issues": 2,
+      "open_issues": 3,
       "owner": "wenhwu",
       "repo": "awesome-remote-sensing-change-detection",
       "stars": 2383,
