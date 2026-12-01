@@ -70,7 +70,7 @@
             "open_issues": 2,
             "owner": "abdelpy",
             "repo": "FOTBCD-datasets",
-            "stars": 19,
+            "stars": 18,
             "topics": []
           },
           "first_seen": "2026-08-29T00:58:58.235Z"
@@ -890,7 +890,7 @@
             "open_issues": 16,
             "owner": "xwmaxwma",
             "repo": "rschange",
-            "stars": 227,
+            "stars": 228,
             "topics": []
           },
           "first_seen": "2026-08-29T00:58:58.235Z"
@@ -911,7 +911,7 @@
             "open_issues": 10,
             "owner": "Z-Zheng",
             "repo": "pytorch-change-models",
-            "stars": 270,
+            "stars": 271,
             "topics": []
           },
           "first_seen": "2026-08-29T00:58:58.235Z"
@@ -1262,7 +1262,7 @@
                     "open_issues": 5,
                     "owner": "likyoo",
                     "repo": "DynamicEarth",
-                    "stars": 143,
+                    "stars": 144,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:58.235Z"
@@ -1325,7 +1325,7 @@
                     "open_issues": 10,
                     "owner": "Z-Zheng",
                     "repo": "pytorch-change-models",
-                    "stars": 270,
+                    "stars": 271,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:58.235Z"
@@ -1523,7 +1523,7 @@
                     "open_issues": 10,
                     "owner": "Z-Zheng",
                     "repo": "pytorch-change-models",
-                    "stars": 270,
+                    "stars": 271,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:58.235Z"
@@ -1610,7 +1610,7 @@
                     "open_issues": 10,
                     "owner": "Z-Zheng",
                     "repo": "pytorch-change-models",
-                    "stars": 270,
+                    "stars": 271,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:58.235Z"
@@ -1933,7 +1933,7 @@
                     "open_issues": 10,
                     "owner": "Z-Zheng",
                     "repo": "pytorch-change-models",
-                    "stars": 270,
+                    "stars": 271,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:58.235Z"
@@ -1954,7 +1954,7 @@
                     "open_issues": 10,
                     "owner": "Z-Zheng",
                     "repo": "pytorch-change-models",
-                    "stars": 270,
+                    "stars": 271,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:58.235Z"
@@ -1996,7 +1996,7 @@
                     "open_issues": 6,
                     "owner": "zmoka-zht",
                     "repo": "CDMamba",
-                    "stars": 118,
+                    "stars": 119,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:58.235Z"
@@ -2017,7 +2017,7 @@
                     "open_issues": 16,
                     "owner": "xwmaxwma",
                     "repo": "rschange",
-                    "stars": 227,
+                    "stars": 228,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:58.235Z"
@@ -2117,8 +2117,8 @@
                     "homepage": "https://arxiv.org/pdf/2304.06710.pdf",
                     "id": 627019632,
                     "language": "Python",
-                    "license": null,
-                    "last_commit": "2024-04-17T05:48:41Z",
+                    "license": "Apache-2.0",
+                    "last_commit": "2026-11-30T17:45:48Z",
                     "open_issues": 1,
                     "owner": "mustansarfiaz",
                     "repo": "ScratchFormer",
@@ -2305,7 +2305,7 @@
                     "open_issues": 10,
                     "owner": "Z-Zheng",
                     "repo": "pytorch-change-models",
-                    "stars": 270,
+                    "stars": 271,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:58.235Z"
@@ -3271,7 +3271,7 @@
                     "open_issues": 10,
                     "owner": "rcdaudt",
                     "repo": "fully_convolutional_change_detection",
-                    "stars": 236,
+                    "stars": 237,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:58.235Z"
@@ -3641,7 +3641,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T23:09:29.185Z",
+    "last_updated": "2026-12-01T07:44:45.663Z",
     "original_repository_info": {
       "archived": false,
       "description": "A comprehensive and up-to-date compilation of datasets, tools, methods, review papers, and competitions for remote sensing change detection.",
@@ -3650,10 +3650,10 @@
       "language": null,
       "license": null,
       "last_commit": "2026-09-09T08:17:49Z",
-      "open_issues": 3,
+      "open_issues": 2,
       "owner": "wenhwu",
       "repo": "awesome-remote-sensing-change-detection",
-      "stars": 2383,
+      "stars": 2384,
       "topics": [
         "awesome",
         "change-detection",
