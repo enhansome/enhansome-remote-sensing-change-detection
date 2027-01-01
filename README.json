@@ -5,27 +5,6 @@
       "items": [
         {
           "node_type": "item",
-          "title": "RSCC",
-          "description": "SCD+BCD Building NeurIPS2025 Open Maxar Data Programme 62,351 512 × 512 0.3-0.8m 31 Locations Globally 5",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "[NeurIPS 2025 D&B] RSCC: A Real-World Remote Sensing Change Caption Dataset",
-            "homepage": null,
-            "id": 918839643,
-            "language": "Python",
-            "license": null,
-            "last_commit": "2026-02-14T07:50:49Z",
-            "open_issues": 0,
-            "owner": "Bili-Sakura",
-            "repo": "RSCC",
-            "stars": 62,
-            "topics": []
-          },
-          "first_seen": "2026-08-29T00:58:58.235Z"
-        },
-        {
-          "node_type": "item",
           "title": "LsSCD-Ex",
           "description": "SCD Land cover JAG2026 Google Earth 100 2048 × 2048 0.6m Nanjing, China 8",
           "children": [],
@@ -70,7 +49,28 @@
             "open_issues": 2,
             "owner": "abdelpy",
             "repo": "FOTBCD-datasets",
-            "stars": 18,
+            "stars": 19,
+            "topics": []
+          },
+          "first_seen": "2026-08-29T00:58:58.235Z"
+        },
+        {
+          "node_type": "item",
+          "title": "RSCC",
+          "description": "SCD+BCD Building NeurIPS2025 Open Maxar Data Programme 62,351 512 × 512 0.3-0.8m 31 Locations Globally 5",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "[NeurIPS 2025 D&B] RSCC: A Real-World Remote Sensing Change Caption Dataset",
+            "homepage": null,
+            "id": 918839643,
+            "language": "Python",
+            "license": null,
+            "last_commit": "2026-02-14T07:50:49Z",
+            "open_issues": 0,
+            "owner": "Bili-Sakura",
+            "repo": "RSCC",
+            "stars": 63,
             "topics": []
           },
           "first_seen": "2026-08-29T00:58:58.235Z"
@@ -87,9 +87,9 @@
             "id": 942239920,
             "language": "Python",
             "license": null,
-            "last_commit": "2026-04-21T09:42:17Z",
+            "last_commit": "2026-12-22T17:49:51Z",
             "open_issues": 1,
-            "owner": "ChangeCapsInRS",
+            "owner": "MOSAICResearchGr",
             "repo": "MOSAIC-SEN2-CC",
             "stars": 9,
             "topics": []
@@ -188,7 +188,7 @@
             "open_issues": 2,
             "owner": "zmoka-zht",
             "repo": "FoBa",
-            "stars": 39,
+            "stars": 41,
             "topics": []
           },
           "first_seen": "2026-08-29T00:58:58.235Z"
@@ -259,7 +259,7 @@
             "open_issues": 1,
             "owner": "bobo59",
             "repo": "MSRSCD",
-            "stars": 4,
+            "stars": 5,
             "topics": []
           },
           "first_seen": "2026-08-29T00:58:58.235Z"
@@ -301,7 +301,7 @@
             "open_issues": 2,
             "owner": "oshholail",
             "repo": "EGY-BCD",
-            "stars": 20,
+            "stars": 21,
             "topics": []
           },
           "first_seen": "2026-08-29T00:58:58.235Z"
@@ -360,11 +360,11 @@
             "id": 465604283,
             "language": "Python",
             "license": null,
-            "last_commit": "2026-06-19T01:09:05Z",
+            "last_commit": "2026-12-18T03:00:35Z",
             "open_issues": 0,
             "owner": "zxk688",
             "repo": "GVLM",
-            "stars": 100,
+            "stars": 102,
             "topics": []
           },
           "first_seen": "2026-08-29T00:58:58.235Z"
@@ -385,7 +385,7 @@
             "open_issues": 0,
             "owner": "fitzpchao",
             "repo": "BANDON",
-            "stars": 83,
+            "stars": 85,
             "topics": []
           },
           "first_seen": "2026-08-29T00:58:58.235Z"
@@ -427,7 +427,7 @@
             "open_issues": 12,
             "owner": "Chen-Yang-Liu",
             "repo": "RSICC",
-            "stars": 147,
+            "stars": 149,
             "topics": [
               "remote-sensing-image-change-captioning"
             ]
@@ -450,7 +450,7 @@
             "open_issues": 3,
             "owner": "liumency",
             "repo": "SYSU-CD",
-            "stars": 83,
+            "stars": 84,
             "topics": []
           },
           "first_seen": "2026-08-29T00:58:58.235Z"
@@ -471,7 +471,7 @@
             "open_issues": 4,
             "owner": "S2Looking",
             "repo": "Dataset",
-            "stars": 94,
+            "stars": 95,
             "topics": []
           },
           "first_seen": "2026-08-29T00:58:58.235Z"
@@ -492,7 +492,7 @@
             "open_issues": 4,
             "owner": "S2Looking",
             "repo": "Dataset",
-            "stars": 94,
+            "stars": 95,
             "topics": []
           },
           "first_seen": "2026-08-29T00:58:58.235Z"
@@ -576,7 +576,7 @@
             "open_issues": 7,
             "owner": "GeoZcx",
             "repo": "A-deeply-supervised-image-fusion-network-for-change-detection-in-remote-sensing-images",
-            "stars": 235,
+            "stars": 236,
             "topics": []
           },
           "first_seen": "2026-08-29T00:58:58.235Z"
@@ -624,7 +624,7 @@
             "open_issues": 7,
             "owner": "Junjue-Wang",
             "repo": "DisasterM3",
-            "stars": 153,
+            "stars": 155,
             "topics": []
           },
           "first_seen": "2026-08-29T00:58:58.235Z"
@@ -641,11 +641,11 @@
             "id": 899308536,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-07-21T11:43:55Z",
-            "open_issues": 4,
+            "last_commit": "2026-12-27T03:01:38Z",
+            "open_issues": 1,
             "owner": "ChenHongruixuan",
             "repo": "BRIGHT",
-            "stars": 265,
+            "stars": 272,
             "topics": [
               "artificial-intelligence",
               "building-damage-assessment",
@@ -739,7 +739,7 @@
             "open_issues": 0,
             "owner": "whudk",
             "repo": "EVLab-CMCD",
-            "stars": 12,
+            "stars": 13,
             "topics": [
               "change-detection",
               "computer-vision",
@@ -842,7 +842,7 @@
             "open_issues": 0,
             "owner": "geodrak",
             "repo": "OMBRIA",
-            "stars": 30,
+            "stars": 31,
             "topics": []
           },
           "first_seen": "2026-08-29T00:58:58.235Z"
@@ -863,7 +863,7 @@
             "open_issues": 1,
             "owner": "PatrickTUM",
             "repo": "multimodalCD_ISPRS21",
-            "stars": 95,
+            "stars": 96,
             "topics": []
           },
           "first_seen": "2026-08-29T00:58:58.235Z"
@@ -874,6 +874,43 @@
     {
       "description": null,
       "items": [
+        {
+          "node_type": "item",
+          "title": "OpenUMCD",
+          "description": "A Python toolbox for unsupervised multimodal change detection with 27 methods (including SR-GCAE, FD-MCD, and IM4CD) and 11 benchmark datasets spanning SAR–optical, SAR–SAR, optical–optical, and map–optical pairs. Its command-line interface and Python API support benchmarking and change detection on co-registered image pairs without labeled training data.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "[ISPRS J P&RS 2026, 2023 & IEEE TGRS 2022] Start here for unsupervised multimodal change detection: 27 methods and 11 datasets, ready to run",
+            "homepage": "https://www.sciencedirect.com/science/article/pii/S0924271626000559?via%3Dihub",
+            "id": 544370173,
+            "language": "Python",
+            "license": "Apache-2.0",
+            "last_commit": "2026-12-30T09:44:41Z",
+            "open_issues": 0,
+            "owner": "ChenHongruixuan",
+            "repo": "OpenUMCD",
+            "stars": 54,
+            "topics": [
+              "autoencoder",
+              "benchmark",
+              "change-detection",
+              "graph-convolutional-networks",
+              "heterogeneous-change-detection",
+              "multimodal-change-detection",
+              "multimodal-data",
+              "python",
+              "remote-sensing",
+              "sar",
+              "structural-relationship",
+              "synthetic-aperture-radar",
+              "toolkit",
+              "unsupervised-learning",
+              "unsupervised-multimodal-change-detection"
+            ]
+          },
+          "first_seen": "2027-01-01T22:46:29.110Z"
+        },
         {
           "node_type": "item",
           "title": "rschange",
@@ -911,7 +948,7 @@
             "open_issues": 10,
             "owner": "Z-Zheng",
             "repo": "pytorch-change-models",
-            "stars": 271,
+            "stars": 274,
             "topics": []
           },
           "first_seen": "2026-08-29T00:58:58.235Z"
@@ -928,11 +965,11 @@
             "id": 519390178,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-06-15T14:21:01Z",
+            "last_commit": "2026-12-18T03:12:58Z",
             "open_issues": 94,
             "owner": "likyoo",
             "repo": "open-cd",
-            "stars": 913,
+            "stars": 920,
             "topics": [
               "bit",
               "change-detection",
@@ -960,7 +997,7 @@
             "open_issues": 19,
             "owner": "PaddlePaddle",
             "repo": "PaddleRS",
-            "stars": 493,
+            "stars": 495,
             "topics": [
               "change-detection",
               "classification",
@@ -1019,7 +1056,7 @@
             "open_issues": 2,
             "owner": "ChenHongruixuan",
             "repo": "ChangeDetectionRepository",
-            "stars": 538,
+            "stars": 539,
             "topics": [
               "change-detection",
               "deep-learning",
@@ -1082,7 +1119,7 @@
                     "open_issues": 1,
                     "owner": "blaz-r",
                     "repo": "mason_cd",
-                    "stars": 25,
+                    "stars": 26,
                     "topics": [
                       "change-detection",
                       "clcd",
@@ -1098,6 +1135,27 @@
                     ]
                   },
                   "first_seen": "2026-09-09T19:47:08.410Z"
+                },
+                {
+                  "node_type": "item",
+                  "title": "RSFM fusion",
+                  "description": "Exploring complementarity towards enhanced remote sensing foundation models GIScience & Remote Sensing 2026 DOFA, TerraMind, Prithvi, RemoteCLIP Spatially gated feature fusion, binary change detection SpaceNet7 -",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "Official repository of the work Exploring Complementarity Towards Enhanced Remote Sensing Foundation Models.",
+                    "homepage": null,
+                    "id": 1318133756,
+                    "language": "Python",
+                    "license": "MIT",
+                    "last_commit": "2026-12-02T09:59:25Z",
+                    "open_issues": 0,
+                    "owner": "DavidePiccinini98",
+                    "repo": "Complementarity_of_Remote_Sensing_Foundation_Models",
+                    "stars": 5,
+                    "topics": []
+                  },
+                  "first_seen": "2027-01-01T22:46:29.110Z"
                 },
                 {
                   "node_type": "item",
@@ -1178,7 +1236,7 @@
                     "open_issues": 2,
                     "owner": "NK-JittorCV",
                     "repo": "ViTP",
-                    "stars": 180,
+                    "stars": 178,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:58.235Z"
@@ -1217,10 +1275,10 @@
                     "language": "Jupyter Notebook",
                     "license": null,
                     "last_commit": "2026-04-21T02:46:35Z",
-                    "open_issues": 3,
+                    "open_issues": 4,
                     "owner": "dyzy41",
                     "repo": "PeftCD",
-                    "stars": 41,
+                    "stars": 44,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:58.235Z"
@@ -1262,7 +1320,7 @@
                     "open_issues": 5,
                     "owner": "likyoo",
                     "repo": "DynamicEarth",
-                    "stars": 144,
+                    "stars": 145,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:58.235Z"
@@ -1283,7 +1341,7 @@
                     "open_issues": 7,
                     "owner": "Junjue-Wang",
                     "repo": "DisasterM3",
-                    "stars": 153,
+                    "stars": 155,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:58.235Z"
@@ -1325,7 +1383,7 @@
                     "open_issues": 10,
                     "owner": "Z-Zheng",
                     "repo": "pytorch-change-models",
-                    "stars": 271,
+                    "stars": 274,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:58.235Z"
@@ -1346,7 +1404,7 @@
                     "open_issues": 2,
                     "owner": "StephenApX",
                     "repo": "UCD-SCM",
-                    "stars": 74,
+                    "stars": 75,
                     "topics": [
                       "change-detection",
                       "clip",
@@ -1397,7 +1455,7 @@
                     "open_issues": 14,
                     "owner": "dyzy41",
                     "repo": "ChangeCLIP",
-                    "stars": 157,
+                    "stars": 156,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:58.235Z"
@@ -1456,6 +1514,34 @@
             },
             {
               "children": [
+                {
+                  "node_type": "item",
+                  "title": "ChangeFlow",
+                  "description": "ChangeFlow - Generative Remote Sensing Change Detection Using Latent Rectified Flow AAAI2027 Rectified flow, Change detection as mask generation SYSU, LEVIR, CLCD, OSCD, SECOND",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "[AAAI27] ChangeFlow - Generative Remote Sensing Change Detection Using Latent Rectified Flow",
+                    "homepage": "https://blaz-r.github.io/changeflow_cd/",
+                    "id": 1238559577,
+                    "language": "Python",
+                    "license": "MIT",
+                    "last_commit": "2026-12-08T10:16:11Z",
+                    "open_issues": 0,
+                    "owner": "blaz-r",
+                    "repo": "changeflow",
+                    "stars": 21,
+                    "topics": [
+                      "aaai2027",
+                      "change-detection",
+                      "earth-observation",
+                      "generative-ai",
+                      "rectified-flow",
+                      "remote-sensing"
+                    ]
+                  },
+                  "first_seen": "2027-01-01T22:46:29.110Z"
+                },
                 {
                   "node_type": "item",
                   "title": "DreamCD",
@@ -1523,7 +1609,7 @@
                     "open_issues": 10,
                     "owner": "Z-Zheng",
                     "repo": "pytorch-change-models",
-                    "stars": 271,
+                    "stars": 274,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:58.235Z"
@@ -1610,7 +1696,7 @@
                     "open_issues": 10,
                     "owner": "Z-Zheng",
                     "repo": "pytorch-change-models",
-                    "stars": 271,
+                    "stars": 274,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:58.235Z"
@@ -1656,7 +1742,7 @@
                     "open_issues": 16,
                     "owner": "wgcban",
                     "repo": "ddpm-cd",
-                    "stars": 351,
+                    "stars": 352,
                     "topics": [
                       "change-detection",
                       "climate-change",
@@ -1690,7 +1776,7 @@
                     "open_issues": 0,
                     "owner": "blaz-r",
                     "repo": "BTC-change-detection",
-                    "stars": 43,
+                    "stars": 44,
                     "topics": [
                       "btc",
                       "change-detection",
@@ -1796,7 +1882,7 @@
                     "open_issues": 2,
                     "owner": "zmoka-zht",
                     "repo": "FoBa",
-                    "stars": 39,
+                    "stars": 41,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:58.235Z"
@@ -1817,7 +1903,7 @@
                     "open_issues": 2,
                     "owner": "liuxuanguang",
                     "repo": "GSTM-SCD",
-                    "stars": 28,
+                    "stars": 30,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:58.235Z"
@@ -1933,7 +2019,7 @@
                     "open_issues": 10,
                     "owner": "Z-Zheng",
                     "repo": "pytorch-change-models",
-                    "stars": 271,
+                    "stars": 274,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:58.235Z"
@@ -1954,7 +2040,7 @@
                     "open_issues": 10,
                     "owner": "Z-Zheng",
                     "repo": "pytorch-change-models",
-                    "stars": 271,
+                    "stars": 274,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:58.235Z"
@@ -2029,7 +2115,7 @@
                   "children": [],
                   "repo_info": {
                     "archived": false,
-                    "description": "[IEEE TGRS 2024] ChangeMamba: Remote Sensing Change Detection Based on Spatio-Temporal State Space Model",
+                    "description": "[IEEE TGRS 2024] ChangeMamba: Remote sensing change detection based on spatio-temporal state space model",
                     "homepage": "https://ieeexplore.ieee.org/document/10565926",
                     "id": 781912774,
                     "language": "Python",
@@ -2038,7 +2124,7 @@
                     "open_issues": 6,
                     "owner": "ChenHongruixuan",
                     "repo": "ChangeMamba",
-                    "stars": 664,
+                    "stars": 671,
                     "topics": [
                       "binary-change-detection",
                       "building-damage-assessment",
@@ -2164,7 +2250,7 @@
                     "open_issues": 3,
                     "owner": "VMarsocci",
                     "repo": "3DCD",
-                    "stars": 34,
+                    "stars": 35,
                     "topics": [
                       "change-detection",
                       "dataset",
@@ -2193,7 +2279,7 @@
                     "open_issues": 0,
                     "owner": "IdeGelis",
                     "repo": "torch-points3d-SiameseKPConv",
-                    "stars": 44,
+                    "stars": 45,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:58.235Z"
@@ -2273,11 +2359,11 @@
                     "id": 519390178,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-06-15T14:21:01Z",
+                    "last_commit": "2026-12-18T03:12:58Z",
                     "open_issues": 94,
                     "owner": "likyoo",
                     "repo": "open-cd",
-                    "stars": 913,
+                    "stars": 920,
                     "topics": [
                       "bit",
                       "change-detection",
@@ -2305,7 +2391,7 @@
                     "open_issues": 10,
                     "owner": "Z-Zheng",
                     "repo": "pytorch-change-models",
-                    "stars": 271,
+                    "stars": 274,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:58.235Z"
@@ -2326,7 +2412,7 @@
                     "open_issues": 0,
                     "owner": "ZSVOS",
                     "repo": "FHD",
-                    "stars": 20,
+                    "stars": 21,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:58.235Z"
@@ -2395,7 +2481,7 @@
                     "open_issues": 9,
                     "owner": "wgcban",
                     "repo": "ChangeFormer",
-                    "stars": 632,
+                    "stars": 635,
                     "topics": [
                       "attention-mechanism",
                       "change-detection",
@@ -2428,7 +2514,7 @@
                     "open_issues": 36,
                     "owner": "justchenhao",
                     "repo": "BIT_CD",
-                    "stars": 526,
+                    "stars": 524,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:58.235Z"
@@ -2456,7 +2542,7 @@
                     "open_issues": 0,
                     "owner": "tangkai-RS",
                     "repo": "Shield",
-                    "stars": 19,
+                    "stars": 20,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:58.235Z"
@@ -2680,12 +2766,12 @@
                     "homepage": null,
                     "id": 646103103,
                     "language": "Python",
-                    "license": null,
-                    "last_commit": "2024-01-05T07:43:04Z",
-                    "open_issues": 2,
+                    "license": "Apache-2.0",
+                    "last_commit": "2026-12-29T08:26:58Z",
+                    "open_issues": 0,
                     "owner": "ChenHongruixuan",
                     "repo": "I3PE",
-                    "stars": 43,
+                    "stars": 45,
                     "topics": [
                       "change-detection",
                       "convolutional-neural-networks",
@@ -2717,7 +2803,7 @@
                     "open_issues": 3,
                     "owner": "guanyuezhen",
                     "repo": "A2Net",
-                    "stars": 91,
+                    "stars": 92,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:58.235Z"
@@ -2780,7 +2866,7 @@
                     "open_issues": 3,
                     "owner": "NightSongs",
                     "repo": "LightCDNet",
-                    "stars": 41,
+                    "stars": 42,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:58.235Z"
@@ -2952,7 +3038,7 @@
                     "id": 388457640,
                     "language": "Python",
                     "license": null,
-                    "last_commit": "2026-02-02T08:23:08Z",
+                    "last_commit": "2026-12-30T01:34:32Z",
                     "open_issues": 23,
                     "owner": "DingLei14",
                     "repo": "Bi-SRNet",
@@ -2977,7 +3063,7 @@
                     "open_issues": 5,
                     "owner": "wgcban",
                     "repo": "SemiCD",
-                    "stars": 155,
+                    "stars": 156,
                     "topics": [
                       "change-detection",
                       "consistency",
@@ -3197,11 +3283,11 @@
                     "id": 519390178,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-06-15T14:21:01Z",
+                    "last_commit": "2026-12-18T03:12:58Z",
                     "open_issues": 94,
                     "owner": "likyoo",
                     "repo": "open-cd",
-                    "stars": 913,
+                    "stars": 920,
                     "topics": [
                       "bit",
                       "change-detection",
@@ -3229,7 +3315,7 @@
                     "open_issues": 0,
                     "owner": "summitgao",
                     "repo": "SAR_CD_DDNet",
-                    "stars": 65,
+                    "stars": 66,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:58.235Z"
@@ -3300,7 +3386,7 @@
                 "id": 776075654,
                 "language": "HTML",
                 "license": null,
-                "last_commit": "2026-06-25T20:34:24Z",
+                "last_commit": "2026-12-26T10:30:29Z",
                 "open_issues": 0,
                 "owner": "oballinger",
                 "repo": "PWTT",
@@ -3346,7 +3432,7 @@
                 "open_issues": 2,
                 "owner": "GERSL",
                 "repo": "CCDC",
-                "stars": 108,
+                "stars": 109,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:58:58.235Z"
@@ -3399,7 +3485,7 @@
             "open_issues": 2,
             "owner": "MinZHANG-WHU",
             "repo": "Change-Detection-Review",
-            "stars": 912,
+            "stars": 910,
             "topics": [
               "artificial-intelligence",
               "caffe",
@@ -3588,7 +3674,7 @@
             "open_issues": 2,
             "owner": "MinZHANG-WHU",
             "repo": "Change-Detection-Review",
-            "stars": 912,
+            "stars": 910,
             "topics": [
               "artificial-intelligence",
               "caffe",
@@ -3623,11 +3709,11 @@
             "id": 795430193,
             "language": null,
             "license": null,
-            "last_commit": "2026-12-02T07:52:23Z",
+            "last_commit": "2026-12-24T06:50:10Z",
             "open_issues": 0,
             "owner": "DoongLi",
             "repo": "Awesome-Scene-Change-Detection",
-            "stars": 170,
+            "stars": 171,
             "topics": [
               "awesome",
               "change-detection",
@@ -3641,19 +3727,19 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T14:26:51.353Z",
+    "last_updated": "2027-01-01T22:46:29.110Z",
     "original_repository_info": {
       "archived": false,
       "description": "A comprehensive and up-to-date compilation of datasets, tools, methods, review papers, and competitions for remote sensing change detection.",
       "homepage": null,
       "id": 155948788,
       "language": null,
-      "license": null,
-      "last_commit": "2026-09-09T08:17:49Z",
+      "license": "NOASSERTION",
+      "last_commit": "2026-12-31T04:05:31Z",
       "open_issues": 2,
       "owner": "wenhwu",
       "repo": "awesome-remote-sensing-change-detection",
-      "stars": 2384,
+      "stars": 2392,
       "topics": [
         "awesome",
         "change-detection",
@@ -3662,7 +3748,7 @@
         "remote-sensing"
       ]
     },
-    "original_repository_sha": "5d8244da408913113d4368f6d728d88de1e8d323",
+    "original_repository_sha": "275698edabedd0a5965336a0e409b925e42ae2e6",
     "enhanced_repository": "enhansome/enhansome-remote-sensing-change-detection",
     "enhanced_repository_description": null,
     "title": "Awesome Datasets with stars"
